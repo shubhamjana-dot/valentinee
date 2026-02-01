@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine's Day Proposal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&amp;family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    html, body, #app {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden !important;
+}
+
+#app {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+    body {
+  box-sizing: border-box;
+  overflow: hidden;
+  height: 100vh;
+
+  #app {
+  height: 100vh;
+  overflow: hidden;
+}
+
+}
+
+    
+    .handwriting {
+      font-family: 'Caveat', cursive;
+    }
+    
+    .clean-font {
+      font-family: 'Poppins', sans-serif;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+    }
+    
+    @keyframes shake {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(-5deg); }
+      75% { transform: rotate(5deg); }
+    }
+    
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+    
+    @keyframes slideIn {
+      from { transform: translateY(20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    
+    @keyframes popIn {
+      0% { transform: scale(0); opacity: 0; }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    
+    .mailbox:hover {
+      animation: shake 0.5s ease-in-out;
+    }
+    
+    .float-anim {
+      animation: float 3s ease-in-out infinite;
+    }
+    
+    .heartbeat-anim {
+      animation: heartbeat 1.5s ease-in-out infinite;
+    }
+    
+    .slide-in {
+      animation: slideIn 0.6s ease-out;
+    }
+    
+    .pop-in {
+      animation: popIn 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    }
+    
+    .letter-paper {
+      background: linear-gradient(to bottom, 
+        transparent 0%, 
+        transparent calc(100% - 1px),
+        #3f3f46 calc(100% - 1px),
+        #3f3f46 100%
+      );
+      background-size: 100% 30px;
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="m-0 p-0">
+  <div id="app" class="h-full w-full relative overflow-hidden"><!-- Slide 1: Mailbox -->
+   <div id="slide-1" class="absolute inset-0 flex items-center justify-center transition-opacity duration-500">
+    <div class="absolute inset-0 bg-gradient-to-br from-gray-900 via-rose-900 to-black"></div><!-- Floating hearts background -->
+    <div class="absolute inset-0 overflow-hidden pointer-events-none">
+     <div class="absolute top-[10%] left-[10%] text-4xl opacity-20 float-anim" style="animation-delay: 0s;">
+      💕
+     </div>
+     <div class="absolute top-[20%] right-[15%] text-3xl opacity-20 float-anim" style="animation-delay: 0.5s;">
+      💖
+     </div>
+     <div class="absolute bottom-[20%] left-[20%] text-5xl opacity-20 float-anim" style="animation-delay: 1s;">
+      💝
+     </div>
+     <div class="absolute bottom-[30%] right-[10%] text-3xl opacity-20 float-anim" style="animation-delay: 1.5s;">
+      💗
+     </div>
+    </div>
+    <div class="relative z-10 text-center">
+     <h1 class="handwriting text-6xl md:text-8xl font-bold text-rose-300 mb-8 drop-shadow-lg">You've Got Mail! 💌</h1><!-- Animated Mailbox -->
+     <div class="mailbox cursor-pointer inline-block" id="mailbox">
+      <svg width="200" height="200" viewbox="0 0 200 200" class="drop-shadow-2xl"><!-- Mailbox body --> <rect x="40" y="80" width="120" height="80" rx="15" fill="#dc2626" /> <rect x="40" y="80" width="120" height="40" rx="15" fill="#ef4444" /> <!-- Mailbox flag --> <rect x="150" y="70" width="30" height="8" rx="2" fill="#ffffff" /> <circle cx="150" cy="74" r="4" fill="#ffffff" /> <!-- Mailbox door --> <path d="M 60 120 Q 100 140 140 120" fill="#991b1b" stroke="#7f1d1d" stroke-width="2" /> <!-- Letter peeking out --> <rect x="80" y="90" width="40" height="30" rx="3" fill="#fef3c7" stroke="#fbbf24" stroke-width="2" /> <line x1="85" y1="100" x2="115" y2="100" stroke="#f59e0b" stroke-width="1.5" /> <line x1="85" y1="107" x2="115" y2="107" stroke="#f59e0b" stroke-width="1.5" /> <line x1="85" y1="114" x2="105" y2="114" stroke="#f59e0b" stroke-width="1.5" /> <!-- Heart seal --> <path d="M 100 105 L 98 107 L 100 109 L 102 107 Z" fill="#dc2626" /> <!-- Mailbox post --> <rect x="90" y="160" width="20" height="30" fill="#92400e" /> <rect x="70" y="185" width="60" height="10" rx="5" fill="#78350f" />
+      </svg>
+     </div>
+     <p class="handwriting text-3xl text-rose-400 mt-8 animate-bounce">Click the mailbox to open! 👆</p>
+    </div>
+   </div><!-- Slide 2: Letter Message -->
+   <!-- Slide 2: Letter Message -->
+<div id="slide-2" class="absolute inset-0 w-screen h-screen opacity-0 pointer-events-none transition-opacity duration-500">
+  <div class="absolute inset-0 bg-gradient-to-br from-gray-900 via-zinc-900 to-black"></div>
+
+  <div class="relative z-10 w-full h-full slide-in overflow-y-auto">
+
+    <div class="p-10 md:p-20 letter-paper min-h-screen">
+
+      <div class="text-center mb-10">
+        <div class="text-6xl mb-4 heartbeat-anim">💝</div>
+      </div>
+
+      <div class="handwriting text-rose-100 space-y-6 max-w-4xl mx-auto">
+
+        <p class="text-center">
+          <span class="text-rose-400 font-bold text-4xl">To: </span>
+          <span id="recipient-name" class="text-rose-300 font-bold text-4xl">Dristi Nair (Jana)</span>
+        </p>
+
+        <div class="my-8 h-1 bg-gradient-to-r from-transparent via-rose-600 to-transparent"></div>
+
+        <div id="love-message" class="text-2xl leading-relaxed text-left text-rose-200 space-y-4">
+
+Come closer.<br>
+I like watching you pretend you're not already mine.<br><br>
+
+Every step you take toward me<br>
+feels like surrender dressed as confidence.<br>
+And I love how you try to hide the way<br>
+your breath changes when I'm near.<br><br>
+
+I don't want polite love.<br>
+I want the kind that lingers on your skin,<br>
+that follows you into quiet rooms,<br>
+that makes you ache in the sweetest way<br>
+when I'm not touching you.<br><br>
+
+Stay right there…<br>
+in that space where wanting becomes unbearable,<br>
+where your thoughts keep circling back to me,<br>
+and you realize<br>
+you don't actually want to escape it.
+
+        </div>
+
+        <div class="my-8 h-1 bg-gradient-to-r from-transparent via-rose-600 to-transparent"></div>
+
+        <p class="text-right">
+          <span class="text-rose-400 font-bold text-4xl">From: </span>
+          <span id="sender-name" class="text-rose-300 font-bold text-4xl">Shubham Jana</span>
+        </p>
+
+      </div>
+
+      <div class="text-center mt-12">
+        <button id="next-btn" class="clean-font bg-gradient-to-r from-rose-600 to-red-700 hover:from-rose-700 hover:to-red-800 text-white text-xl font-bold px-12 py-5 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300">
+          Continue 💖
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+   <div id="slide-3" class="absolute inset-0 flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-500">
+    <div class="absolute inset-0 bg-gradient-to-br from-black via-rose-950 to-gray-900"></div><!-- Floating hearts -->
+    <div class="absolute inset-0 overflow-hidden pointer-events-none">
+     <div class="absolute top-[5%] left-[5%] text-5xl opacity-30 heartbeat-anim" style="animation-delay: 0s;">
+      ❤️
+     </div>
+     <div class="absolute top-[15%] right-[10%] text-4xl opacity-30 heartbeat-anim" style="animation-delay: 0.3s;">
+      💕
+     </div>
+     <div class="absolute bottom-[10%] left-[15%] text-6xl opacity-30 heartbeat-anim" style="animation-delay: 0.6s;">
+      💖
+     </div>
+     <div class="absolute bottom-[20%] right-[5%] text-4xl opacity-30 heartbeat-anim" style="animation-delay: 0.9s;">
+      💗
+     </div>
+     <div class="absolute top-[40%] left-[8%] text-3xl opacity-30 heartbeat-anim" style="animation-delay: 1.2s;">
+      💝
+     </div>
+     <div class="absolute top-[50%] right-[12%] text-5xl opacity-30 heartbeat-anim" style="animation-delay: 1.5s;">
+      💘
+     </div>
+    </div>
+<div class="relative z-10 text-center px-4 pop-in w-full h-full flex flex-col items-center justify-start overflow-y-auto">
+     <div class="mb-4">
+      <div class="text-7xl md:text-8xl mb-4 heartbeat-anim inline-block">
+       🌹
+      </div>
+     </div>
+     <h1 class="handwriting text-4xl md:text-6xl font-bold text-rose-300 mb-2 drop-shadow-lg">Will You Be My</h1>
+     <h1 class="handwriting text-5xl md:text-7xl font-bold text-rose-400 mb-8 drop-shadow-lg">Valentine? 💕</h1><!-- Meme placeholder -->
+     <div class="mb-8 inline-block">
+      <div class="bg-zinc-900 rounded-2xl p-3 shadow-2xl border-4 border-rose-800">
+       <div class="w-48 h-48 md:w-64 md:h-64 bg-gradient-to-br from-gray-800 to-rose-950 rounded-xl flex items-center justify-center">
+        <div class="text-center">
+         <div class="text-6xl mb-3">
+          🥺
+         </div>
+         <p class="handwriting text-xl text-rose-200">Please say yes...</p>
+        </div>
+       </div>
+      </div>
+     </div><!-- Buttons Container -->
+     <div class="relative w-full h-24 flex items-center justify-center mb-4"><button id="yes-btn" class="clean-font bg-gradient-to-r from-green-500 to-emerald-500 hover:from-green-600 hover:to-emerald-600 text-white text-xl md:text-2xl font-bold px-10 py-4 rounded-full shadow-2xl transform hover:scale-110 transition-all duration-300 z-10"> Yes! 💚 </button> <button id="no-btn" class="clean-font bg-gradient-to-r from-gray-400 to-gray-500 text-white text-xl md:text-2xl font-bold px-10 py-4 rounded-full shadow-2xl transition-all duration-200 absolute" style="left: 60%;"> No 😢 </button>
+     </div>
+     <p class="handwriting text-xl text-rose-400 opacity-70">(Try clicking No... I dare you! 😏)</p>
+    </div>
+   </div><!-- Slide 4: Success! -->
+   <!-- Slide 4: Success -->
+<div id="slide-4" class="absolute inset-0 w-screen h-screen opacity-0 pointer-events-none transition-opacity duration-500">
+
+  <div class="absolute inset-0 bg-gradient-to-br from-gray-900 via-emerald-950 to-black"></div>
+
+  <div id="hearts-container" class="absolute inset-0 overflow-hidden pointer-events-none"></div>
+
+  <div class="relative z-10 w-full h-full overflow-y-auto">
+
+    <div class="min-h-screen flex flex-col items-center justify-center text-center px-6">
+
+      <div class="text-9xl mb-6 pop-in">🎉</div>
+
+      <h1 class="handwriting text-7xl font-bold text-emerald-300 mb-6 slide-in">
+        Yayyyy! 💚✨
+      </h1>
+
+      <h2 class="handwriting text-5xl text-emerald-400 mb-10 slide-in">
+        You Made My Day!
+      </h2>
+
+      <p class="handwriting text-3xl text-emerald-200 max-w-2xl leading-relaxed">
+        This is going to be the best Valentine's Day ever 💕
+      </p>
+
+      <div class="mt-8 flex gap-4 text-5xl">
+        ❤️ 💖 💕 💝
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+  <script>
+    const defaultConfig = {
+      recipient_name: "Dristi Nair (Jana)",
+      sender_name: "Shubham Jana",
+      love_message: "Come closer.\nI like watching you pretend you're not already mine.\n\nEvery step you take toward me\nfeels like surrender dressed as confidence.\nAnd I love how you try to hide the way\nyour breath changes when I'm near.\n\nI don't want polite love.\nI want the kind that lingers on your skin,\nthat follows you into quiet rooms,\nthat makes you ache in the sweetest way\nwhen I'm not touching you.\n\nStay right there…\nin that space where wanting becomes unbearable,\nwhere your thoughts keep circling back to me,\nand you realize\nyou don't actually want to escape it.",
+      background_color: "#fda4af",
+      text_color: "#be123c",
+      primary_action_color: "#f43f5e",
+      secondary_action_color: "#10b981",
+      font_family: "Caveat",
+      font_size: 16
+    };
+
+    let currentSlide = 1;
+    
+    // Slide navigation
+    function showSlide(slideNum) {
+      for (let i = 1; i <= 4; i++) {
+        const slide = document.getElementById(`slide-${i}`);
+        if (i === slideNum) {
+          slide.style.opacity = '1';
+          slide.style.pointerEvents = 'auto';
+        } else {
+          slide.style.opacity = '0';
+          slide.style.pointerEvents = 'none';
+        }
+      }
+      currentSlide = slideNum;
+    }
+    
+    // Mailbox click
+    document.getElementById('mailbox').addEventListener('click', () => {
+      showSlide(2);
+    });
+    
+    // Next button
+    document.getElementById('next-btn').addEventListener('click', () => {
+      showSlide(3);
+    });
+    
+    // Yes button
+    document.getElementById('yes-btn').addEventListener('click', () => {
+      showSlide(4);
+      createHeartsExplosion();
+    });
+    
+    // No button dodging logic
+    const noBtn = document.getElementById('no-btn');
+    let dodgeCount = 0;
+    
+    noBtn.addEventListener('mouseenter', () => {
+      dodgeButton();
+    });
+    
+    noBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      dodgeButton();
+    });
+    
+    // For touch devices
+    noBtn.addEventListener('touchstart', (e) => {
+      e.preventDefault();
+      dodgeButton();
+    });
+    
+    function dodgeButton() {
+      dodgeCount++;
+      
+      const slide = document.getElementById('slide-3');
+      const slideRect = slide.getBoundingClientRect();
+      const btnRect = noBtn.getBoundingClientRect();
+      
+      // Calculate safe boundaries (keeping button within slide)
+      const maxX = slideRect.width - btnRect.width - 100;
+      const maxY = slideRect.height - btnRect.height - 100;
+      const minX = 100;
+      const minY = 100;
+      
+      // Generate random position
+      let randomX = Math.random() * (maxX - minX) + minX;
+      let randomY = Math.random() * (maxY - minY) + minY;
+      
+      // Make button smaller each time (more desperate)
+      const newSize = Math.max(0.4, 1 - (dodgeCount * 0.1));
+      noBtn.style.transform = `scale(${newSize})`;
+      
+      // Position the button
+      noBtn.style.left = randomX + 'px';
+      noBtn.style.top = randomY + 'px';
+      
+      // Change button text to show desperation
+      const desperateMessages = [
+        "No 😢",
+        "Wait... No? 🥺",
+        "Really? 😭",
+        "Please? 🥹",
+        "Don't do this 😢",
+        "Think again! 💔",
+        "You sure? 😰",
+        "Last chance! 🙏",
+        "Nooo! 😭😭"
+      ];
+      
+      if (dodgeCount <= desperateMessages.length) {
+        noBtn.textContent = desperateMessages[Math.min(dodgeCount - 1, desperateMessages.length - 1)];
+      }
+    }
+    
+    // Hearts explosion effect
+    function createHeartsExplosion() {
+      const container = document.getElementById('hearts-container');
+      const hearts = ['❤️', '💕', '💖', '💗', '💝', '💘', '💞', '💓'];
+      
+      for (let i = 0; i < 50; i++) {
+        setTimeout(() => {
+          const heart = document.createElement('div');
+          heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+          heart.style.position = 'absolute';
+          heart.style.fontSize = Math.random() * 30 + 20 + 'px';
+          heart.style.left = Math.random() * 100 + '%';
+          heart.style.top = '100%';
+          heart.style.transition = 'all 2s ease-out';
+          heart.style.pointerEvents = 'none';
+          
+          container.appendChild(heart);
+          
+          setTimeout(() => {
+            heart.style.top = -100 + 'px';
+            heart.style.opacity = '0';
+            heart.style.transform = `translateX(${(Math.random() - 0.5) * 200}px) rotate(${Math.random() * 360}deg)`;
+          }, 50);
+          
+          setTimeout(() => {
+            heart.remove();
+          }, 2100);
+        }, i * 50);
+      }
+    }
+
+    // Element SDK integration
+    async function onConfigChange(config) {
+      const recipientName = document.getElementById('recipient-name');
+      const senderName = document.getElementById('sender-name');
+      const loveMessage = document.getElementById('love-message');
+      
+      recipientName.textContent = config.recipient_name || defaultConfig.recipient_name;
+      senderName.textContent = config.sender_name || defaultConfig.sender_name;
+      
+      const message = config.love_message || defaultConfig.love_message;
+      loveMessage.innerHTML = message.replace(/\n/g, '<br>');
+      
+      // Apply font
+      const customFont = config.font_family || defaultConfig.font_family;
+      const elements = document.querySelectorAll('.handwriting');
+      elements.forEach(el => {
+        el.style.fontFamily = `${customFont}, cursive`;
+      });
+      
+      // Apply font size
+      const baseSize = config.font_size || defaultConfig.font_size;
+      document.documentElement.style.fontSize = `${baseSize}px`;
+    }
+
+    function mapToCapabilities(config) {
+      return {
+        recolorables: [],
+        borderables: [],
+        fontEditable: {
+          get: () => config.font_family || defaultConfig.font_family,
+          set: (value) => { 
+            config.font_family = value; 
+            window.elementSdk.setConfig({ font_family: value }); 
+          }
+        },
+        fontSizeable: {
+          get: () => config.font_size || defaultConfig.font_size,
+          set: (value) => { 
+            config.font_size = value; 
+            window.elementSdk.setConfig({ font_size: value }); 
+          }
+        }
+      };
+    }
+
+    function mapToEditPanelValues(config) {
+      return new Map([
+        ["recipient_name", config.recipient_name || defaultConfig.recipient_name],
+        ["sender_name", config.sender_name || defaultConfig.sender_name],
+        ["love_message", config.love_message || defaultConfig.love_message]
+      ]);
+    }
+
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c6f7a65b1243d2b',t:'MTc2OTkyODI0NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
